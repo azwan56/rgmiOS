@@ -1,6 +1,6 @@
 name: RGM
 options:
-  bundleIdPrefix: com.alexwan
+  bundleIdPrefix: com.zhongwan
   deploymentTarget:
     iOS: "16.0"
   createIntermediateGroups: true
@@ -13,9 +13,13 @@ targets:
     settings:
       base:
         PRODUCT_NAME: "RGM"
-        PRODUCT_BUNDLE_IDENTIFIER: com.alexwan.rgmapp
+        PRODUCT_BUNDLE_IDENTIFIER: com.zhongwan.rgmapp
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: 3KKA582ZSN
+        CODE_SIGN_ENTITLEMENTS: RGM/RGM.entitlements
         INFOPLIST_FILE: RGM/Info.plist
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
         SWIFT_VERSION: "5.9"
         TARGETED_DEVICE_FAMILY: "1"
